@@ -1,6 +1,10 @@
-# BRECHA
+![Fatal Funnel](imagens/capa.jpg)
 
-Jogo de tiro tático para jogar com os amigos. Nome provisório, ainda em desenvolvimento. Só para Windows.
+# FATAL FUNNEL
+
+Jogo de tiro tático para jogar com os amigos. *Quem entra primeiro, morre primeiro.*
+
+Ainda em desenvolvimento, só para Windows. Até a versão 2.3 ele se chamava BRECHA.
 
 ## Baixar pela primeira vez
 
@@ -21,7 +25,7 @@ Os arquivos `.blocos`, `.indice` e `versao.txt` são usados pelo próprio jogo. 
 
 - Texturas, céus, móveis e objetos: [Poly Haven](https://polyhaven.com) (CC0)
 - Sons: The Free Firearm Sound Library, da Still North Media (CC0), e gravações CC0 do OpenGameArt
-- Letra: Saira (OFL)
+- Letras: League Gothic e Archivo (OFL)
 - Soldados, adaptados a este jogo: Grab3D.com (CC0, feitos com ajuda de IA); "FSB Operator", de SpatialNeglect ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)); "Antiradiation suit OZK", de sanyaork e marko1937 (CC BY 4.0); "SWAT Operator Remastered"; "Soldier Outfit v1", de RMDavid; "Arctic Soldier" e "Navy Sailor", de PKO e B3DK
 - Vozes dos inimigos: sintéticas, feitas com o Piper, voz "edresson" (CC BY 4.0)
 - Quadros das explosões: Unity Labs Paris (CC0)
